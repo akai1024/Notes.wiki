@@ -1,1 +1,1 @@
-Welcome to the notes wiki!
+這是用來記錄工程師的點滴，like an engineer。

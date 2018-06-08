@@ -11,9 +11,9 @@
 `chmod +x fileName.sh`
 
 # 解壓縮.gz
-1. gzip -d
-2. gunzip
+1. gzip -d FileName.gz
+2. gunzip FileName.gz
 
 # 解壓縮.tar
 1. 打包：tar cvf FileName.tar DirName
-2. 解包： tar xvf FileName.tar
+2. 解包：tar xvf FileName.tar

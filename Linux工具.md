@@ -13,3 +13,7 @@
 # 解壓縮
 1. gzip -d
 2. gunzip
+
+.tar
+打包：tar cvf FileName.tar DirName
+解包： tar xvf FileName.tar

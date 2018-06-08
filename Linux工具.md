@@ -9,3 +9,7 @@
 # 指令
 1. 改變.sh檔案為可執行(executable)
 `chmod +x fileName.sh`
+
+# 解壓縮
+1. gzip -d
+2. gunzip

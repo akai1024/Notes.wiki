@@ -10,10 +10,10 @@
 1. 改變.sh檔案為可執行(executable)
 `chmod +x fileName.sh`
 
-# 解壓縮
+# 解壓縮.gz
 1. gzip -d
 2. gunzip
 
-.tar
-打包：tar cvf FileName.tar DirName
-解包： tar xvf FileName.tar
+# 解壓縮.tar
+1. 打包：tar cvf FileName.tar DirName
+2. 解包： tar xvf FileName.tar

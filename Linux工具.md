@@ -4,3 +4,7 @@
 
 # 系統
 1. htop 檢視系統運作狀況(cpu, ram...)
+
+
+# 指令
+1. 改變.sh檔案為可執行(executable) chmod +x fileName.sh

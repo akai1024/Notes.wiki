@@ -18,3 +18,9 @@
 # 解壓縮.tar
 1. 打包：tar cvf FileName.tar DirName
 2. 解包：tar xvf FileName.tar
+
+# 連線測試curl
+GET 方法的請求沒什麼特殊的，直接在url 中放上數據就可以了
+curl 127.0.0.1:8080/someServlet?someGetParam=test
+POST 方法的話就需要使用-d
+curl -d 'postParam=testPost' 127.0.0.1:8080/someServlet?someGetParam=test

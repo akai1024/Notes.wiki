@@ -11,6 +11,16 @@
 1. 改變.sh檔案為可執行(executable)
 `chmod +x fileName.sh`
 
+2. su：轉換用戶身份。
+[root@linux ~]# su [-lcm] [username]
+參數：
+-   ：變換身份為 root，取得一個新的 shell，使用 root 的環境設定參數檔
+     ，如 /root/.bash_profile 等。
+-l username ：變換身份為 username，且使用 username 的所有相關環境設定檔。
+-m,-p  ：使用目前的環境設定，而不重新讀取新使用者的設定檔。
+-c command  ：僅進行一次指令 command。
+
+
 # 解壓縮.gz
 1. gzip -d FileName.gz
 2. gunzip FileName.gz

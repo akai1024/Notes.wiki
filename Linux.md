@@ -17,7 +17,7 @@
 -l username：變換身份為 username，且使用 username 的所有相關環境設定檔。
 -m,-p：使用目前的環境設定，而不重新讀取新使用者的設定檔。
 -c command：僅進行一次指令 command。
-
+3. 改變時區 timedatectl set-timezone Asia/Taipei
 
 # 解壓縮.gz
 1. gzip -d FileName.gz

@@ -1,7 +1,4 @@
-
-***
-
-delimiter #
+> delimiter #
 
 CREATE PROCEDURE testProcedure2()
 BEGIN

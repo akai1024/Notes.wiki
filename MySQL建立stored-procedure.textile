@@ -13,4 +13,4 @@ end while;
 
 END 
 #
-delimiter ; -- 在使用heidiSQL時這行要註解掉，原因還不知道
+delimiter ; -- 在使用heidiSQL時這行要註解掉，原因還不知道，註解之後也不會影響下一個query的結尾符(還是;)

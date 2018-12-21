@@ -1,3 +1,4 @@
+`
 delimiter #
 
 CREATE PROCEDURE testProcedure2()
@@ -14,3 +15,4 @@ end while;
 END 
 #
 delimiter ; -- 在使用heidiSQL時這行要註解掉，原因還不知道
+`

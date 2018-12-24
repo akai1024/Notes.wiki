@@ -11,6 +11,13 @@ flush privileges;
 <pre><code>
 Slave>
 stop slave;
-change master to master_host='127.0.0.1', master_user='rpl', master_password='rpl123', master_log_file='KAI-PC-bin.000003', master_log_pos=345679;
+
+change master to
+master_host='127.0.0.1',
+master_user='rpl',
+master_password='rpl123',
+master_log_file='KAI-PC-bin.000003',
+master_log_pos=345679;
+
 start slave;
 </code></pre>

@@ -7,7 +7,7 @@
 # 系統
 1. htop 檢視系統運作狀況(cpu, ram...)
 2. 檢視環境變數 env, set
-3. 查詢版本方式: ls -l /etc/*-release 列出所有release相關檔案，以Ubuntu為例 cat /etc/os-release即可看os訊息(或cat /etc/lsb-release查看簡略一點的資訊)
+3. 查詢版本方式: `ls -l /etc/*-release`列出所有release相關檔案，以Ubuntu為例`cat /etc/os-release`即可看os訊息(或`cat /etc/lsb-release`查看簡略一點的資訊)
 
 ***
 
